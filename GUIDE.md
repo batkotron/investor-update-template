@@ -106,4 +106,4 @@ Write the update on the same day every month, even if nothing happened. Especial
 
 ---
 
-Built by [Michael Batko](https://batko.ai). More fundraising tools at [batko.ai/raise](https://batko.ai/raise).
+Built by [Michael Batko](https://batko.ai). More on fundraising at [batko.ai/blog](https://batko.ai/blog).

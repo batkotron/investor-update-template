@@ -35,7 +35,7 @@ Read [`GUIDE.md`](./GUIDE.md) for the why behind each section.
 
 ## More resources
 
-- [batko.ai/raise](https://batko.ai/raise) - Tools for founders raising capital
+- [SAFE calculator](https://batkotron.github.io/safe-calculator/) and [cap table tool](https://batkotron.github.io/cap-table/) - Free, for founders raising capital
 - [batko.ai/blog](https://batko.ai/blog) - Writing on fundraising, traction, and company building
 
 ## Licence
